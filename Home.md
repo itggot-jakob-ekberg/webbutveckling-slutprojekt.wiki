@@ -1,4 +1,14 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-04-04
+
+## Vad har du gjort?
+Jag har bestämt mig på en idee och är nu helt övertygat på vad jag ska göra för något. Jag har bestämt mig för att göra en hemsida till vårt spel. 
+
+## Vad gick bra?
+det mesta, jag kom på en bra design idee men jag har inte gjort klart allt ännu. Jag måste fortsätta jobba på mina olika meny designs som jag inte har gjort klart ännu
+
+## Vad gick dåligt?
+inte så mycket direkt men jag hann inte så långt på min skiss.
 
 # 2019-04-04
 
