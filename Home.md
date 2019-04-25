@@ -1,4 +1,16 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-04-25
+
+## Vad har du gjort?
+Fortsatt på min skiss. Har inte gått så bra dock då jag inte kommit så långt. Har fortfarande tre sidor kvar som jag måste designa. 
+
+## Vad gick bra?
+inget
+
+## Vad gick dåligt?
+Typ allt då jag inte hann så långt
+
+
 # 2019-04-04
 
 ## Vad har du gjort?
