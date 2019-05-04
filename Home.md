@@ -1,4 +1,28 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-03
+
+## Vad har du gjort?
+Gjorde klart skiss för mobile. Nu är det bara desktop skisserna kvar.
+
+## Vad gick bra?
+Att skissa då jag lyckades hitta en design som jag tyckte om. Det var lite svårt att göra en design som inte var så enfärgig och grå men sammtidigt hålla sig konsekvent med min förra design på första sidan.
+
+## Vad gick dåligt?
+inget.
+
+# 2019-05-02
+
+## Vad har du gjort?
+Började göra min första sida i html, css och javascript även om jag inte 100% är klar med min skiss. Detta gjorde jag då jag kände att jag inte behövde hjälp med min skiss utan kunde då göra den hemma. Men då jag oftast får problem med css/html var det viktigarre att få möjligheten av att få hjälp ifrån lärare. Jag skapade däremot bara den sidan som jag visste att jag var 100% klar med skiss på, alltså första mobil sidan. Jag har gjort, header, meny knapp som ändras till kryss när man tryckt på den, 3 lådor som inte är helt klara men ska länka till andra sidor, en meny som saknar länkar men har text och layout som jag vill ha den, bytt font till catamaran då den är fin.
+
+## Vad gick bra?
+Det flöt på bra genom lektionen för det mesta.
+
+## Vad gick dåligt?
+När jag skapade lådan som åker ner när man trycker på meny knappen uppkomm ett problem. Då det var display:flex på min header, som lådan div class menubox ligger i. Detta gjorde att när klassen activate som läggs till .menubox och gjorde height från 0 till 325 lade sig lådan efter min meny knapp, till höger, när jag ville att den skulle sträcka sig hela vägen över skärmen och ligga under hela headern. 
+Detta löste jag med genom att sätta position absolute på den istället.
+
+
 # 2019-04-25
 
 ## Vad har du gjort?
@@ -8,10 +32,10 @@ Fortsatt på min skiss. Har inte gått så bra dock då jag inte kommit så lån
 inget
 
 ## Vad gick dåligt?
-Typ allt då jag inte hann så långt
+Allt då jag inte hann så långt
 
 
-# 2019-04-04
+# 2019-04-11
 
 ## Vad har du gjort?
 Jag har bestämt mig på en idee och är nu helt övertygat på vad jag ska göra för något. Jag har bestämt mig för att göra en hemsida till vårt spel. 
