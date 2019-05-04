@@ -1,4 +1,15 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-04
+
+## Vad har du gjort?
+Jag lade till en txt på hur jag vill att animationerna ska se ut. Den ligger i misc med min xd prototyp. Gjorde så att när man hoverar över en av de tre rutorna på frammsidan så kommer det up ett svart genomskinligt lager med lite text och en "read more" knapp som är en <a> tagg som ska länka till en annan sida.
+
+## Vad gick bra?
+Jag gjorde en Javascript funktion som var som en hover men den istället agerade på ett annat element. Ex, man hoverar över en låda och då ändras en annan lådas height till 100% så man kan se den. Detta gjorde jag men onmouseenter på försa objektet, och sedan en onmouseleave på lådan som kommer upp framför den första. 
+
+## Vad gick dåligt?
+Allt gick bra tills jag märkte att min javascript funktion inte fungerade som den skulle när man hade element inuti den stora svarta genomskinliga lådan som kommer framför den man hoverar över. När man hade pekaren över dessa objekt så räknades det som en onmouseleave och därmed stängdes hela svarta lådan ner och blev height: 0 igen. Jag löste detta med pointer-event:none i css. Men då uppstod ett till problem, då fungerade inte mina länkar längre pga en länk är ett pointer event. Det var då jag sökte upp problemet och hittade att man kunde använda CSS hover för att ändra på ett annat element. Alltså var min javascript funktion helt onödig och sämre än CSS hover metoden då länken fungerade som den skulle på CSS hover metoden men inte på min Javascript.
+
 # 2019-05-03
 
 ## Vad har du gjort?
