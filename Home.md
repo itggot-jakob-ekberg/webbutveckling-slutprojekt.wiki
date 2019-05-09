@@ -1,4 +1,16 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-07
+
+## Vad har du gjort?
+Jag lade till en text class för att ta bort reduntant kod. Jag behövde i CSS alltid byta font och färg på all text som jag gjorde, men nu använder jag istället en class som har color:white och font-family: 'Catamaran', sans-serif; vilket betyder att varje gånga jag gör en ny text någonstans behöver jag bara bestämma text storlek och text weight, om jag inte har använt dem tidigare. Jag gjorde klart skissen så Desktop är helt klar nu också. Gjort klart både Contact och Team sidorna.
+Båda dessa sidorna var inte speciellt svåra att skapa då allt jag behövde göra var att skapa layouten jag ville ha med hjälp av grid och grid-areas. Däremot behöver jag fortfarande lägga till bilder i de olika div classerna som behöver bilder då de flesta är bara temporära.
+
+## Vad gick bra?
+Det mesta gick bra.
+
+## Vad gick dåligt?
+inget gick dåligt.
+
 # 2019-05-04
 
 ## Vad har du gjort?
