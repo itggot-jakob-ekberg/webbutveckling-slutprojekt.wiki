@@ -1,4 +1,17 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-09
+
+## Vad har du gjort?
+Jag har gjort klart sissta sidan, Projects.html. Just nu har jag lagt till en temporär youtube länk där jag sen hade tänkt att ha en trailer. Jag har lagt till ett roterande bild album med två knappar för att byta bild åt höger eller vänster. Det är ett domscript som använder sig av olika index för att rotera vilka element som har display= none eller display =block (alltså default värdet). Detta gör att det bara visas en bild i taget och byter vilken bild som visas när man trycker på en av pilarna. Jag lade till div klasser med classen mySlides då de var dem som användes i dom scriptet, men i exemplet som jag hittade scriptet använde dem img klasser. Jag valde att inte ha img klasser då jag vet att när man sedan ska göra sidan till desktop så är det svårt att byta bilden till en anna störra bild. Det går såklart att använda samma bild men för optimerings skull är det bättre att ha en mindre bild till mobile. Jag tog också bort alla saker som hade att göra med en stylesheet som dom använde då jag inte hade tänkt att använda det och istället bestämma själv hur mina vänster och höger knappar ska se ut.
+
+## Vad gick bra?
+att lägga till domscriptet och anpassa det till min layout och min sida.
+
+## Vad gick dåligt?
+
+När jag lade in den temporära videon så var den för stor för sidan. Men det gick lätt att ändra då det finns width och height som man kan ändra i raden html som man får när man tar en embedded youtube länk. Då jag ville ändra width på videon tog jag det första värdet delat på 320 vilket var width som jag ville ha den som, och då fick man en förändrings faktor. Den använde jag för att multiplicera med höjden för att sedan kunna ha kvar samma spect ratio, så att man inte får svarta "bars" på Youtube videon om man inte är fullscreen.
+Jag hade först tänkt att göra det roterande bild albummet i css med keyframes, men då jag visste att man kunde göra det lättare med javascript, eftersom jag inte riktigt visste hur keyframes fungerade, valde jag att lösa det på det sättet istället.
+
 # 2019-05-07
 
 ## Vad har du gjort?
