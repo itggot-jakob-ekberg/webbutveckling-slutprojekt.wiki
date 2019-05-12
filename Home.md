@@ -1,4 +1,7 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+
+(Jag har mejlat filmad genomgång av sidan till David Lundholm)
+
 # 2019-05-11
 
 ## Vad har du gjort?
