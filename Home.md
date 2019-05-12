@@ -1,4 +1,20 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-11
+
+## Vad har du gjort?
+Lagt till deskonly, en klass som bara har display none på mobile och display initial på desktop så jag undviker redundant kod med att skriva det överallt där jag bara ska ha ett element på desktop.
+Samt en mobileonly klass som gör samma sak fast är istället display: initial på mobile och display none på desktop.
+
+då mobil sidorna alltid behövdes scrollas på så behövde jag aldrig tänka på om de var för små. Det blev dock ett problem då desktop. Contact sidan täckte inte hela height men detta löste jag världigt enkelt med att sätta min-height till 100vh, detta gjorde att om en sida inte är helt uppfylld fylls den fortfarande ut med bakgrunden så det inte bara är vitt där istället.
+
+Fixat layout för desktop versionen av Contact.html. Nu när jag hade deskonly och mobileonly klasserna så gick det väldigt mycket snabbare då mobile sidan hade kvar frontbox bilden längst upp men desktop inte skulle ha det. Desktop sidan skulle också ha mer seperators vilket lätt gick att fixa pga mina nya klasser. Blev nästan helt klar med Team.html också men måste fortfarande lägga alla seperators i linje med bilden brevid och se till så att texten alltid stannar innanför och inte sträcker sig längre än den ska.
+
+## Vad gick bra?
+Layout gick bra att göra nu med nya klasserna och att jag redan hade fixat sidebar(som förut var headern) gjorde att det inte var lika mycket jobb.
+
+## Vad gick dåligt?
+Hittade inte så många bra metoder för att lösa problemet när sidan blev för liten, men som sagt fixade jag det men min-height 100 vh
+
 # 2019-05-10
 
 ## Vad har du gjort?
@@ -8,7 +24,9 @@ Började på desktop version av index.html. Fixade layout för hela sidan. Vissa
 Det mesta gick bra tillslut
 
 ## Vad gick dåligt?
-Var väldigt trött så många saker gick inte som jag ville det och sen när jag märkte vad felet var så kände jag mig bara dum. Det kunde vara saker som att jag hade satt en height istället för en width osv. Men jag löste allt tillslut
+Var väldigt trött så många saker gick inte som jag ville det och sen när jag märkte vad felet var så kände jag mig bara dum. Det kunde vara saker som att jag hade satt en height istället för en width osv. Men jag löste allt tillslut.
+
+Headern som nu blev en sidebar på desktop var lite svår att göra då det var mycket som gick fel. Sakerna lade sig inte riktigt så som jag trodde men löste det med att sätta en grid i menubox som nu ligger på hela header istället. Detta gjorde det lättare att placera allt korrekt.
 
 
 # 2019-05-09
