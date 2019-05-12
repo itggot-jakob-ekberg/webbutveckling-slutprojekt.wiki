@@ -1,4 +1,16 @@
 Welcome to the webbutveckling-slutprojekt wiki!
+# 2019-05-10
+
+## Vad har du gjort?
+Började på desktop version av index.html. Fixade layout för hela sidan. Vissa element som tex loggan hade jag tänkt att bara ha på desktop och valde därför att använda display none på mobil medans jag har display initial på desktop. På det sättet kommer det inte påverka layouts på mobil versionen men sammtidigt göra att man kan lägga till element till desktop sidan. 
+
+## Vad gick bra?
+Det mesta gick bra tillslut
+
+## Vad gick dåligt?
+Var väldigt trött så många saker gick inte som jag ville det och sen när jag märkte vad felet var så kände jag mig bara dum. Det kunde vara saker som att jag hade satt en height istället för en width osv. Men jag löste allt tillslut
+
+
 # 2019-05-09
 
 ## Vad har du gjort?
