@@ -2,6 +2,29 @@ Welcome to the webbutveckling-slutprojekt wiki!
 # 2019-05-11
 
 ## Vad har du gjort?
+Ändrade så att activate inte har en width eller top 86px längre, utan satte dem på menubox från början istället då de gjorde så att transition på menyn inte fungerade. Den blev mindre i både width och ändrade position vilket var något som jag inte ville att man skulle se. Bara att menyn skulle åka upp och ner med en transition på.
+
+Lade till display: flex; och  align-items: flex-end; på fronbox då collapsebox som låg inne i den men med height 0 expanderades från ovansidan inte undersidan så som jag ville det. Jag försökte först göra det med position rellative och bottom 0 då jag tänkte att position relative utgår ifrån lådan elementet ligger i, men det gjorde inget så det funkade inte. 
+
+Ändrade så att collapsebox hade 100% width från början då det gjorde att man inte kunde animera height på vägen ut. Alltså efter man slutade hover. Detta gjorde att jag bara fick animation på när collapsebox åkte upp, men inte när den åkte ner. 
+
+Ändrade på skissen av projects.html till desktop då jag tyckte det såg konstigt ut att ha trailern längst upp och valde därför istället att byta platts på dem. Detta tyckte jag blev mycket bättre då bilderna och texten tar mer fokus. 
+
+Tog bort den temporära videon och bytte ut mot ett medelande om att trailern är påväg. Detta var pga jag inte hunnit göra själva videon för trailern ännu men att man fortfarande förstår vart den ska ligga i layouten.
+
+Har photoshoppat alla bilder och lag in nya. Har använt mig av lagermaskar + duplicerat lager för att ha kvar orginal bilden. Detta var för att redigera bilderna icke destruktivt så att om jag ville ändra något senare så kan jag enkelt gå tillbaks från där jag började. Har gjort mobile och desktop versioner av alla bilder, förutom några. Då dessa bilder ska vara samma på mobile och desktop. Detta är för att de blir mindre i förhållande till resten på dekstop, och på mobile så är de större förhållande till resten, vilket var något som jag hade i min skiss.
+
+
+## Vad gick bra?
+Mycket.
+
+## Vad gick dåligt?
+Bild redigeringen gick bra men det tog väldigt långt tid. 
+
+
+# 2019-05-11
+
+## Vad har du gjort?
 Lagt till deskonly, en klass som bara har display none på mobile och display initial på desktop så jag undviker redundant kod med att skriva det överallt där jag bara ska ha ett element på desktop.
 Samt en mobileonly klass som gör samma sak fast är istället display: initial på mobile och display none på desktop.
 
