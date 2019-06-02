@@ -1,6 +1,10 @@
 Welcome to the webbutveckling-slutprojekt wiki!
 
-(Jag har mejlat filmad genomgång av sidan till David Lundholm)
+#2019-06-02
+
+Lagt till en review section med annat font och har använt av olika sätt att ändra på den,
+Ändrat majoriteten av alla divs till mer relevanta semantiska html taggar,
+Gjort en minified version av min css main.min.css och länkat den i alla html sidor för bättre optimering
 
 # 2019-05-11
 
